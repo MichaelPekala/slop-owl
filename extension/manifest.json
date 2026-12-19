@@ -1,0 +1,77 @@
+{
+  "manifest_version": 3,
+  "name": "Slop Owl: AI checker for Amazon listings",
+  "version": "2.5.0",
+  "description": "Checks Amazon product pictures, descriptions and reviews for signs of AI, and shows the answer in a bar across the top of the listing.",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "Show the Slop Owl result"
+  },
+  "permissions": [
+    "offscreen"
+  ],
+  "host_permissions": [
+    "https://m.media-amazon.com/*",
+    "https://images-na.ssl-images-amazon.com/*",
+    "https://images-eu.ssl-images-amazon.com/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.amazon.com/*",
+        "https://www.amazon.ca/*",
+        "https://www.amazon.co.uk/*",
+        "https://www.amazon.com.au/*",
+        "https://www.amazon.in/*"
+      ],
+      "include_globs": [
+        "*/dp/*",
+        "*/gp/product/*",
+        "*/gp/aw/d/*",
+        "*/gp/offer-listing/*",
+        "*/product/*"
+      ],
+      "run_at": "document_start",
+      "js": [
+        "images.js",
+        "analyze.js",
+        "report-style.js",
+        "report.js",
+        "content.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://www.amazon.com/*product-reviews/*",
+        "https://www.amazon.ca/*product-reviews/*",
+        "https://www.amazon.co.uk/*product-reviews/*",
+        "https://www.amazon.com.au/*product-reviews/*",
+        "https://www.amazon.in/*product-reviews/*"
+      ],
+      "js": [
+        "images.js",
+        "analyze.js",
+        "report-style.js",
+        "report.js",
+        "reviews-page.js"
+      ]
+    }
+  ],
+  "cross_origin_embedder_policy": {
+    "value": "require-corp"
+  },
+  "cross_origin_opener_policy": {
+    "value": "same-origin"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  }
+}

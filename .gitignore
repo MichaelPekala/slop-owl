@@ -1,0 +1,10 @@
+# Saved store pages can contain names and delivery addresses
+/Amazon*.html
+/Amazon*_files/
+
+# Generated
+/dist/
+/second-look/
+/second-look.zip
+__pycache__/
+*.pyc

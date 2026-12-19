@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slop Owl: AI checker for Amazon listings</title>
+<link rel="icon" href="extension/mark.svg">
+<link rel="stylesheet" href="demo/demo.css">
+<script src="extension/images.js" defer></script>
+<script src="extension/analyze.js" defer></script>
+<script src="extension/report-style.js" defer></script>
+<script src="extension/report.js" defer></script>
+<script src="demo/demo.js" defer></script>
+</head>
+<body>
+<header><nav>
+  <div class="brand"><img src="extension/mark.svg" alt="" width="38">Slop Owl</div>
+  <div class="nav-actions"><button id="instructions">Installation guide</button>
+  <a class="download" href="https://github.com/MichaelPekala/amazon-slop-detector/archive/refs/heads/main.zip"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download extension</a></div>
+</nav></header>
+<main>
+  <div class="intro">
+    <div><div class="eyebrow"><span></span> Interactive demo</div>
+    <h1>Amazon listing checker</h1></div>
+    <label for="sample">Sample scenario
+      <span class="select"><select id="sample">
+        <option value="concerns">Buyer concerns</option>
+        <option value="disclosure">AI disclosure</option>
+        <option value="quiet">No clear signs</option>
+      </select><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+    </label>
+  </div>
+  <div class="layout">
+    <article>
+      <div class="listing-head"><span class="amazon">amazon<span>.com</span><svg viewBox="0 0 70 14"><path d="M1 1Q27 18 60 3Q37 25 1 3M53 2Q61-2 66 1Q67 6 61 11L63 4Q62 2 53 3" fill="#ff9700" stroke="none"/></svg></span>
+      <span class="crumbs">Books <span>›</span> Coloring Books</span></div>
+      <aside data-preview></aside>
+      <div class="product">
+        <button id="zoom" title="Inspect cover" aria-label="Enlarge book cover"><img src="demo/woodland.png" alt="Woodland Friends book cover with a sleeping fox"><span><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5M8 10.5h5m-2.5-2.5v5"/></svg></span></button>
+        <div class="details">
+          <h2 id="productTitle">Woodland Friends: A Cozy Coloring Book for Adults and Teens</h2>
+          <div class="author">by <span>Maple Hollow Press</span></div>
+          <div class="rating">4.2 <span aria-label="4.2 stars out of 5">★★★★★</span> <a href="#reviews">128 ratings</a></div>
+          <div class="price"><sup>$</sup>12<sup>99</sup></div>
+          <div class="format">Paperback <b>·</b> 104 pages</div>
+        </div>
+      </div>
+      <div class="copy"><h3>About this book</h3><p id="productDescription"></p></div>
+      <section id="reviews"><h3>Customer reviews</h3><div id="reviewList"></div></section>
+    </article>
+  </div>
+  <div class="note">This demo uses a fictional listing, reviews and sample image data.</div>
+</main>
+<dialog id="install"><button class="close" aria-label="Close">×</button>
+  <img width="42" src="extension/mark.svg" alt=""><h2>Install Slop Owl in Chrome</h2>
+  <ol>
+    <li><a href="https://github.com/MichaelPekala/amazon-slop-detector/archive/refs/heads/main.zip">Download the extension</a> and unzip the file.</li>
+    <li>Open <code>chrome://extensions</code> in desktop Chrome and turn on <strong>Developer mode</strong>.</li>
+    <li>Choose <strong>Load unpacked</strong> and select the <code>extension</code> folder inside the unzipped one.</li>
+    <li>Open or refresh an Amazon product page. Look for the colored bar with the owl across the top of the listing.</li>
+  </ol>
+  <p>Checks English listings on Amazon.com, .ca, .co.uk, .com.au and .in. The extension requests product images from Amazon and analyzes them in your browser.</p>
+</dialog>
+<dialog id="cover"><button class="close" aria-label="Close">×</button><img src="demo/woodland.png" alt="Woodland Friends book cover enlarged"></dialog>
+</body></html>
