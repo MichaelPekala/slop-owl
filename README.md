@@ -55,7 +55,7 @@ Cutoffs are in `Listing.level()` in [analyze.js](extension/analyze.js).
 
 ## Privacy and permissions
 
-Everything runs in Chrome on your computer. There is no account, API key, analytics or outside AI service. The extension downloads listing pictures from three Amazon image hosts without cookies or referrers. It stores nothing. The `offscreen` permission lets it keep the detector in a hidden page, which closes after three idle minutes.
+Everything runs in Chrome on your computer. There is no account, API key, analytics or outside AI service. The extension downloads listing pictures from three Amazon image hosts without cookies or referrers. It saves nothing to disk itself, though Chrome may cache pictures as usual. See the [privacy policy](PRIVACY.md). The `offscreen` permission lets it keep the detector in a hidden page, which closes after three idle minutes.
 
 The detector and its runtime make the extension about 60 MB. Their sources and licences are in [NOTICE.txt](extension/vendor/NOTICE.txt).
 
@@ -76,6 +76,10 @@ There is no build step.
 ## Demo artwork
 
 The fictional cover at [demo/woodland.png](demo/woodland.png) was created with the built-in image generation tool. The exact [generation prompt](demo/cover-prompt.txt) is included. The sample reviews and metadata scenarios are illustrative.
+
+## Support Slop Owl
+
+Slop Owl is free and every feature stays free. If it helped you, you can [leave a tip with PayPal](https://www.paypal.com/donate/?business=WS2L56QJLA53L&no_recurring=0&item_name=Slop+Owl+helps+people+spot+AI-made+Amazon+listings.+It%27s+free%2C+with+no+ads+or+tracking.+A+small+tip+keeps+the+owl+watching%21&currency_code=USD).
 
 ## Not affiliated with Amazon
 
