@@ -4,7 +4,7 @@
 
 Slop Owl is a free Chrome extension that checks the pictures, reviews and description of an Amazon listing for signs of AI. The answer appears in a large colored bar across the top of the page, in plain English.
 
-![Slop Owl's bar opened on a fictional book listing](docs/screenshot.png)
+![Slop Owl's bar above a fictional ornament listing](docs/screenshot.png)
 
 - **Automatic.** It starts checking when the listing opens.
 - **Easy to read.** A “Signs of AI” meter fills and the bar changes color as clues turn up. Click the bar for the reasons, and click a picture to enlarge it.
