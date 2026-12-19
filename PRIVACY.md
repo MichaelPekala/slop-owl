@@ -26,4 +26,4 @@ Slop Owl's use of information follows the [Chrome Web Store User Data Policy](ht
 
 ## Changes and questions
 
-Changes will be posted on this page with a new date. For questions, [open an issue on GitHub](https://github.com/MichaelPekala/amazon-slop-detector/issues). Issues are public, so please leave out personal details.
+Changes will be posted on this page with a new date. For questions, [open an issue on GitHub](https://github.com/MichaelPekala/slop-owl/issues). Issues are public, so please leave out personal details.

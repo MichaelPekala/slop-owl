@@ -46,9 +46,9 @@ Slop Owl is an independent project and is not affiliated with or endorsed by Ama
 | Small promo tile | `store/promo-440x280.png` |
 | Marquee promo tile | `store/marquee-1400x560.png` |
 
-**Homepage URL:** https://github.com/MichaelPekala/amazon-slop-detector
+**Homepage URL:** https://github.com/MichaelPekala/slop-owl
 
-**Support URL:** https://github.com/MichaelPekala/amazon-slop-detector/issues
+**Support URL:** https://github.com/MichaelPekala/slop-owl/issues
 
 ## Privacy
 
@@ -74,7 +74,7 @@ Access to Amazon product and review pages lets the extension read the listing's 
 
 **Data usage:** tick **Website content** only. Google counts reading a page as handling user data, even when it stays on the computer. Then tick the certifications after reading them.
 
-**Privacy policy URL:** https://github.com/MichaelPekala/amazon-slop-detector/blob/main/PRIVACY.md
+**Privacy policy URL:** https://github.com/MichaelPekala/slop-owl/blob/main/PRIVACY.md
 
 ## Distribution
 

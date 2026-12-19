@@ -14,7 +14,7 @@ It is sometimes wrong. See [how accurate it is](#picture-accuracy).
 
 ## Install or update
 
-1. [Download this repository](https://github.com/MichaelPekala/amazon-slop-detector/archive/refs/heads/main.zip) and unzip it.
+1. [Download this repository](https://github.com/MichaelPekala/slop-owl/archive/refs/heads/main.zip) and unzip it.
 2. Open `chrome://extensions` in desktop Chrome and turn on **Developer mode**. Choose **Load unpacked** and select the `extension` folder. To update later, replace the files and click the reload arrow on the Slop Owl card.
 3. Open or refresh a product page on Amazon.com, .ca, .co.uk, .com.au or .in. The text checks are in English.
 
